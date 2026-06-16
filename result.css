@@ -1,0 +1,219 @@
+/* Result Container */
+.result {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.result-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+.result-container h1 {
+  text-align: center;
+  color: #2c3e50;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Result Actions */
+.result-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+/* Timeline Styles */
+.timeline {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.timeline h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 2rem;
+}
+
+.timeline-item {
+  display: flex;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.timeline-marker {
+  background-color: #667eea;
+  color: white;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  margin-right: 2rem;
+  flex-shrink: 0;
+}
+
+.timeline-content {
+  flex: 1;
+  padding: 1rem;
+  border-left: 2px solid #667eea;
+  padding-left: 2rem;
+}
+
+.timeline-content h4 {
+  color: #2c3e50;
+  margin: 0 0 0.5rem 0;
+}
+
+.timeline-content p {
+  color: #555;
+  margin: 0;
+}
+
+/* Buttons */
+.download-button,
+.plan-another-button {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-weight: 600;
+}
+
+.download-button {
+  background-color: #f39c12;
+  color: white;
+}
+
+.download-button:hover {
+  background-color: #e67e22;
+}
+
+.plan-another-button {
+  background-color: #27ae60;
+  color: white;
+}
+
+.plan-another-button:hover {
+  background-color: #229954;
+}
+
+.download-button:active,
+.plan-another-button:active {
+  transform: scale(0.98);
+}
+
+/* No Data Message */
+.no-data {
+  text-align: center;
+  color: #999;
+  padding: 3rem;
+  font-size: 1.1rem;
+}
+
+/* Trip Summary Styles */
+.trip-summary {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.summary-item {
+  padding: 1rem;
+  background-color: #f8f9fa;
+  border-left: 4px solid #667eea;
+  border-radius: 4px;
+}
+
+.summary-item strong {
+  color: #2c3e50;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.summary-item {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* Daily Itinerary Styles */
+.result-container h2 {
+  color: #2c3e50;
+  font-size: 1.8rem;
+  margin-top: 2rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 0.5rem;
+}
+
+.daily-item {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.daily-item h3 {
+  color: #667eea;
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.activity-section {
+  margin-bottom: 1rem;
+  padding: 0.8rem;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+}
+
+.activity-section h4 {
+  color: #2c3e50;
+  margin: 0 0 0.5rem 0;
+}
+
+.activity-section p {
+  color: #555;
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
+}
+
+.day-tips {
+  background-color: #e8f4f8;
+  padding: 1rem;
+  border-radius: 4px;
+  margin-top: 1rem;
+}
+
+.day-tips h4 {
+  color: #2c3e50;
+  margin-top: 0;
+}
+
+.day-tips ul {
+  margin: 0.5rem 0;
+  padding-left: 1.5rem;
+}
+
+.day-tips li {
+  color: #555;
+  margin: 0.3rem 0;
+  font-size: 0.9rem;
+}
+
+
